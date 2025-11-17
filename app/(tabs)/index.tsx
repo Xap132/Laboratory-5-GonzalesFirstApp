@@ -17,6 +17,7 @@ export default function HomeScreen() {
           style={styles.reactLogo}
         />
       }>
+         <ThemedText type="title">HELLO REACT NATIVE! MARVELOUS JACO</ThemedText>
       <ThemedView style={styles.titleContainer}>
         <ThemedText type="title">Welcome!</ThemedText>
         <HelloWave />
